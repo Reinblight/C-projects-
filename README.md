@@ -2,13 +2,13 @@
 
 A collection of C programming projects, practical implementations, and coding exercises developed to strengthen my understanding of programming fundamentals, logical thinking, and problem-solving.
 
-This repository documents my journey of learning **C programming**, starting with basic concepts and progressively exploring different programming techniques through hands-on implementation.
+This repository represents my journey of learning **C programming**, starting with basic concepts and gradually exploring different programming techniques through hands-on coding.
 
 ## 📌 About the Repository
 
-The repository consists of beginner-friendly C programs that demonstrate fundamental programming concepts, including input/output operations, arithmetic calculations, conditional statements, and control structures.
+This repository contains beginner-friendly C programs covering fundamental programming concepts such as input/output operations, arithmetic calculations, conditional statements, loops, and control structures.
 
-Each program is written to improve code readability, logical reasoning, and practical programming skills.
+Each program is designed to improve logical reasoning, develop problem-solving skills, and build a strong foundation in C programming.
 
 ## 📂 Repository Structure
 
@@ -21,28 +21,28 @@ C-projects-/
 │
 ├── armstrong_in_C.c
 │
-└── Robot_moving_using_switch_case.c
+├── Robot_moving_using_switch_case.c
+│
+└── palindrome.c
 ```
 
 ## 🚀 Projects
 
-| No. | Project Name | Description | Concepts |
+| No. | Program | Description | Concepts Used |
 |:---:|---|---|---|
-| 01 | Sum of Two Numbers | Calculates the sum of two user-input numbers. | Variables, Input/Output, Operators |
+| 01 | Sum of Two Numbers | Calculates the sum of two user-input numbers. | Variables, Input/Output, Arithmetic Operators |
 | 02 | Armstrong Number | Checks whether a given number is an Armstrong number. | Loops, Conditional Statements, Arithmetic |
-| 03 | Robot Movement Using Switch Case | Demonstrates robot movement through switch-case operations. | Switch-Case, Control Flow, User Input |
+| 03 | Robot Movement Using Switch Case | Demonstrates robot movement using switch-case statements. | Switch-Case, Control Flow |
+| 04 | Palindrome Number | Checks whether a number reads the same forward and backward. | Loops, Conditional Statements, Number Manipulation |
 
 ## 🛠️ Technologies & Tools
 
 - **Programming Language:** C
 - **Compiler:** GCC
 - **Code Editor:** Visual Studio Code
-- **Version Control:** Git
-- **Platform:** GitHub
+- **Version Control:** Git & GitHub
 
 ## ⚙️ Getting Started
-
-Follow these instructions to run the programs locally.
 
 ### 1. Clone the Repository
 
@@ -58,42 +58,38 @@ cd C-projects-
 
 ### 3. Compile a Program
 
-For example, to compile the Armstrong number program:
+For example:
 
 ```bash
-gcc armstrong_in_C.c -o armstrong
+gcc palindrome.c -o palindrome
 ```
 
-### 4. Run the Program
+### 4. Execute the Program
 
 **Windows:**
 ```bash
-armstrong.exe
+palindrome.exe
 ```
 
 **Linux / macOS:**
 ```bash
-./armstrong
+./palindrome
 ```
 
-You can follow the same process to compile and execute any other C file in this repository.
+Follow the same process to compile and execute other programs in this repository.
 
 ## 🎯 Learning Objectives
 
-Through this repository, I aim to:
-
 - Build a strong foundation in C programming.
-- Understand fundamental programming concepts.
+- Understand programming fundamentals and syntax.
 - Improve logical thinking and problem-solving abilities.
-- Gain practical experience with control structures and loops.
-- Write clean, structured, and maintainable code.
-- Develop confidence in implementing programming solutions.
+- Gain practical experience with loops and conditional statements.
+- Learn to implement different mathematical and logical operations.
+- Develop clean, readable, and structured code.
 
 ## 📈 Future Goals
 
-This repository will continue to evolve as I explore more concepts in C programming.
-
-Planned areas of development include:
+I plan to expand this repository with more advanced C programming concepts, including:
 
 - Arrays and Strings
 - Functions and Recursion

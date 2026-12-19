@@ -15,9 +15,8 @@ This repository contains beginner-friendly C programs covering essential program
 - Loops and Iterations
 - Switch-Case Statements
 - Number Manipulation
+- Arrays and Array Operations
 - Logical Problem Solving
-
-Each program focuses on building a strong programming foundation while improving analytical thinking and problem-solving abilities.
 
 ## 📂 Repository Structure
 
@@ -25,24 +24,24 @@ Each program focuses on building a strong programming foundation while improving
 C-projects-/
 │
 ├── README.md
-│
 ├── sum_of_two_numbers.c
-│
 ├── armstrong_in_C.c
-│
 ├── Robot_moving_using_switch_case.c
-│
-└── palindrome.c
+├── palindrome_in_c.c
+├── insert_and_delete_an_element_inside_an_array.c
+└── to_prove_its_sorted_in_arrays.c
 ```
 
 ## 🚀 Projects & Programs
 
 | No. | Program | Description | Concepts Used |
 |:---:|---|---|---|
-| 01 | Sum of Two Numbers | Calculates the sum of two user-input numbers. | Variables, Input/Output, Arithmetic Operators |
-| 02 | Armstrong Number | Determines whether a given number is an Armstrong number. | Loops, Conditional Statements, Arithmetic |
-| 03 | Robot Movement Using Switch Case | Demonstrates directional robot movement using switch-case statements. | Switch-Case, Control Flow |
-| 04 | Palindrome Number | Checks whether a number reads the same forward and backward. | Loops, Conditional Statements, Number Manipulation |
+| 01 | [Sum of Two Numbers](sum_of_two_numbers.c) | Calculates the sum of two numbers. | Variables, Input/Output, Arithmetic Operators |
+| 02 | [Armstrong Number](armstrong_in_C.c) | Checks whether a number is an Armstrong number. | Loops, Conditional Statements, Arithmetic |
+| 03 | [Robot Movement Using Switch Case](Robot_moving_using_switch_case.c) | Demonstrates directional robot movement. | Switch-Case, Control Flow |
+| 04 | [Palindrome Number](palindrome_in_c.c) | Checks whether a number reads the same forward and backward. | Loops, Conditional Statements, Number Manipulation |
+| 05 | [Update an Array Element](insert_and_delete_an_element_inside_an_array.c) | Replaces an array element at a user-specified position. | Arrays, Loops, Indexing |
+| 06 | [Check Whether an Array Is Sorted](to_prove_its_sorted_in_arrays.c) | Checks whether an array is sorted in ascending order. | Arrays, Loops, Conditional Statements |
 
 ## 🛠️ Technologies & Tools
 
@@ -55,8 +54,6 @@ C-projects-/
 | GitHub | Repository Hosting |
 
 ## ⚙️ Getting Started
-
-Follow these steps to run the programs on your local machine.
 
 ### 1. Clone the Repository
 
@@ -72,10 +69,10 @@ cd C-projects-
 
 ### 3. Compile a Program
 
-For example, to compile the Palindrome program:
+For example:
 
 ```bash
-gcc palindrome.c -o palindrome
+gcc palindrome_in_c.c -o palindrome
 ```
 
 ### 4. Execute the Program
@@ -92,7 +89,7 @@ palindrome.exe
 ./palindrome
 ```
 
-You can follow the same compilation and execution process for any other C program in this repository.
+Follow the same process for any other C program by replacing the source filename.
 
 ## 🎯 Learning Objectives
 
@@ -100,17 +97,16 @@ You can follow the same compilation and execution process for any other C progra
 - Understand fundamental programming concepts and syntax.
 - Improve logical reasoning and problem-solving skills.
 - Gain practical experience with loops and conditional statements.
-- Learn to implement mathematical and logical operations.
+- Learn to work with arrays and perform basic array operations.
+- Implement mathematical and logical operations.
 - Write clean, readable, and structured code.
 - Build confidence through consistent programming practice.
 
 ## 📈 Future Roadmap
 
-I aim to continuously expand this repository by exploring more advanced C programming concepts and developing practical projects.
-
 Planned additions include:
 
-- [ ] Arrays and Strings
+- [ ] Strings
 - [ ] Functions and Recursion
 - [ ] Pointers and Dynamic Memory Allocation
 - [ ] Structures and Unions
@@ -137,5 +133,4 @@ Feel free to explore the programs and share your thoughts!
 ⭐ If you find this repository useful, consider giving it a star!
 
 *Learning by coding. Improving through consistency.*
-
 
